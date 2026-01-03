@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<!-- Title -->
+		<title>zythotexnia-v2</title>
+
+		<!-- favicon -->
+		<link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png" />
+		<link rel="icon" type="image/png" sizes="512x512" href="assets/img/favicon/android-chrome-512x512.png" />
+		<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon/android-chrome-192x192.png" />
+		<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png" />
+		<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png" />
+		<link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon/favicon.ico" />
+		<link rel="manifest" href="assets/img/favicon/site.webmanifest" />
+
+		<!-- vendor css -->
+		<link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="assets/fonts/fonts.css" />
+		<link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
+
+		<!-- main css -->
+		<link rel="stylesheet" href="assets/css/style.css" />
+		<link rel="stylesheet" href="assets/css/responsive.css" />
+	</head>
+
+	<body>
+		<!-- header section start -->
+		<header class="header fixed-top">
+			<div class="container-lg">
+				<div class="header__wrapper d-flex align-items-center">
+					<button title="offcanvas toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu" class="header__menubar border-0 d-lg-none d-flex align-items-center justify-content-center rounded flex-shrink-0 fs-5">
+						<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+							<path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+						</svg>
+					</button>
+					<ul class="header__menu flex-grow-1 d-none d-lg-flex align-items-center justify-content-between">
+						<li><a href="#" class="header__menu-link d-inline-block fw-bold">ΑΡΧΙΚΉ</a></li>
+						<li><a href="#" class="header__menu-link d-inline-block fw-bold">ΓΙΑ ΔΕΣΙΜΟ</a></li>
+						<li><a href="#" class="header__menu-link d-inline-block fw-bold">ΖΥΘΟΤΕΧΝΊΑ</a></li>
+						<li><a href="#" class="header__menu-link d-inline-block fw-bold">ΕΜΠΕΙΡΙΕΣ ΣΤΟ ΧΑΡΤΙ</a></li>
+					</ul>
+					<div class="header__search position-relative">
+						<input title="search" type="search" class="header__search-input w-100 rounded-pill bg-white border-0" />
+						<img src="assets/img/icon/search.svg" alt="search" class="header__search-icon position-absolute top-50 translate-middle-y start-0 ms-3" />
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<!-- offcanvas menu start -->
+
+		<div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel" role="dialog">
+			<div class="offcanvas-header">
+				<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+			</div>
+			<div class="offcanvas-body">
+				<ul class="offcanvas__menu d-flex flex-column gap-4 align-items-center justify-content-center">
+					<li><a href="#" class="offcanvas__menu-link d-inline-block fw-bold fs-5">ΑΡΧΙΚΉ</a></li>
+					<li><a href="#" class="offcanvas__menu-link d-inline-block fw-bold fs-5">ΓΙΑ ΔΕΣΙΜΟ</a></li>
+					<li><a href="#" class="offcanvas__menu-link d-inline-block fw-bold fs-5">ΖΥΘΟΤΕΧΝΊΑ</a></li>
+					<li><a href="#" class="offcanvas__menu-link d-inline-block fw-bold fs-5">ΕΜΠΕΙΡΙΕΣ ΣΤΟ ΧΑΡΤΙ</a></li>
+				</ul>
+			</div>
+		</div>
+		<!-- offcanvas menu end -->
+
+		<!-- header section end -->
+
+		<main>
+			<!-- craft section start -->
+			<section class="craft craft--v2">
+				<div class="container-fluid text-white">
+					<div class="craft__top text-center">
+						<h1>Βήματα παραγωγικής διαδικασίας</h1>
+						<img src="assets/img/craft-text-img.svg" alt="craft-text" class="craft-text" />
+					</div>
+					<div class="theme-tab">
+						<div class="theme-tab__nav-container overflow-auto">
+							<div class="nav nav-tabs justify-content-center mx-auto rounded-pill overflow-hidden flex-nowrap mb-2" id="craft-tab" role="tablist">
+								<button class="nav-link fw-bold rounded-0 active" id="craft-step1-tab" data-bs-toggle="tab" data-bs-target="#craft-step1" type="button" role="tab" aria-controls="craft-step1" aria-selected="true">ΑΛΕΣΜΑ</button>
+								<button class="nav-link fw-bold rounded-0" id="craft-step2-tab" data-bs-toggle="tab" data-bs-target="#craft-step2" type="button" role="tab" aria-controls="craft-step2" aria-selected="false">ΒΡΑΣΗ</button>
+								<button class="nav-link fw-bold rounded-0" id="craft-step3-tab" data-bs-toggle="tab" data-bs-target="#craft-step3" type="button" role="tab" aria-controls="craft-step3" aria-selected="false">
+									ΖΥΜΩΣΗ & <br />
+									DRY HOPPING
+								</button>
+								<button class="nav-link fw-bold rounded-0" id="craft-step4-tab" data-bs-toggle="tab" data-bs-target="#craft-step4" type="button" role="tab" aria-controls="craft-step4" aria-selected="false">
+									ΦΙΛΤΡΑΡΙΣΜΑ <br />
+									ΚΑΙ ΕΜΦΙΑΛΩΣΗ
+								</button>
+							</div>
+						</div>
+						<div class="tab-content mx-auto" id="craft-tabContent">
+							<div class="tab-pane fade show active" id="craft-step1" role="tabpanel" aria-labelledby="craft-step1-tab" tabindex="0">
+								<div class="row gx-2">
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-1.jpg" alt="" /></picture>
+											<p>Οι εκλεκτές βύνες κριθαριού αλέθονται με προσοχή, απελευθερώνοντας την πολύτιμη καρδιά των σπόρων που θα δώσει σώμα και ισορροπία στη Χόππυ Λάγκερ μας.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-2.jpg" alt="" /></picture>
+											<p>Νερό και βύνες συναντιούνται σε ιδανική θερμοκρασία, ξεδιπλώνοντας αρώματα και δημιουργώντας τη βάση για την καθαρή, δροσιστική γεύση.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-3.jpg" alt="" /></picture>
+											<p>Στις δεξαμενές ζύμωσης, και ενώ η μαγιά ξεκινά το έργο της, προστίθενται επιλεγμένοι λυκίσκοι, πλημμυρίζοντας τη Χόππυ Λάγκερ με αρώματα.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-4.jpg" alt="" /></picture>
+											<p>ΣΗ μπύρα μας, αρωματική και κρυστάλλινη, φιλτράρεται και εμφιαλώνεται, προσφέροντας μια δροσερή, ζωντανή εμπειρία γεύσης.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="tab-pane fade" id="craft-step2" role="tabpanel" aria-labelledby="craft-step2-tab" tabindex="0">
+								<div class="row gx-2">
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-1.jpg" alt="" /></picture>
+											<p>Οι εκλεκτές βύνες κριθαριού αλέθονται με προσοχή, απελευθερώνοντας την πολύτιμη καρδιά των σπόρων που θα δώσει σώμα και ισορροπία στη Χόππυ Λάγκερ μας.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-2.jpg" alt="" /></picture>
+											<p>Νερό και βύνες συναντιούνται σε ιδανική θερμοκρασία, ξεδιπλώνοντας αρώματα και δημιουργώντας τη βάση για την καθαρή, δροσιστική γεύση.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-3.jpg" alt="" /></picture>
+											<p>Στις δεξαμενές ζύμωσης, και ενώ η μαγιά ξεκινά το έργο της, προστίθενται επιλεγμένοι λυκίσκοι, πλημμυρίζοντας τη Χόππυ Λάγκερ με αρώματα.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-4.jpg" alt="" /></picture>
+											<p>ΣΗ μπύρα μας, αρωματική και κρυστάλλινη, φιλτράρεται και εμφιαλώνεται, προσφέροντας μια δροσερή, ζωντανή εμπειρία γεύσης.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="tab-pane fade" id="craft-step3" role="tabpanel" aria-labelledby="craft-step3-tab" tabindex="0">
+								<div class="row gx-2">
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-1.jpg" alt="" /></picture>
+											<p>Οι εκλεκτές βύνες κριθαριού αλέθονται με προσοχή, απελευθερώνοντας την πολύτιμη καρδιά των σπόρων που θα δώσει σώμα και ισορροπία στη Χόππυ Λάγκερ μας.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-2.jpg" alt="" /></picture>
+											<p>Νερό και βύνες συναντιούνται σε ιδανική θερμοκρασία, ξεδιπλώνοντας αρώματα και δημιουργώντας τη βάση για την καθαρή, δροσιστική γεύση.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-3.jpg" alt="" /></picture>
+											<p>Στις δεξαμενές ζύμωσης, και ενώ η μαγιά ξεκινά το έργο της, προστίθενται επιλεγμένοι λυκίσκοι, πλημμυρίζοντας τη Χόππυ Λάγκερ με αρώματα.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-4.jpg" alt="" /></picture>
+											<p>ΣΗ μπύρα μας, αρωματική και κρυστάλλινη, φιλτράρεται και εμφιαλώνεται, προσφέροντας μια δροσερή, ζωντανή εμπειρία γεύσης.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="tab-pane fade" id="craft-step4" role="tabpanel" aria-labelledby="craft-step4-tab" tabindex="0">
+								<div class="row gx-2">
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-1.jpg" alt="" /></picture>
+											<p>Οι εκλεκτές βύνες κριθαριού αλέθονται με προσοχή, απελευθερώνοντας την πολύτιμη καρδιά των σπόρων που θα δώσει σώμα και ισορροπία στη Χόππυ Λάγκερ μας.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-2.jpg" alt="" /></picture>
+											<p>Νερό και βύνες συναντιούνται σε ιδανική θερμοκρασία, ξεδιπλώνοντας αρώματα και δημιουργώντας τη βάση για την καθαρή, δροσιστική γεύση.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-3.jpg" alt="" /></picture>
+											<p>Στις δεξαμενές ζύμωσης, και ενώ η μαγιά ξεκινά το έργο της, προστίθενται επιλεγμένοι λυκίσκοι, πλημμυρίζοντας τη Χόππυ Λάγκερ με αρώματα.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-4.jpg" alt="" /></picture>
+											<p>ΣΗ μπύρα μας, αρωματική και κρυστάλλινη, φιλτράρεται και εμφιαλώνεται, προσφέροντας μια δροσερή, ζωντανή εμπειρία γεύσης.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- craft section end -->
+
+			<!-- craft section start -->
+			<section class="craft craft--v2 craft--v3">
+				<div class="container-fluid text-white">
+					<div class="craft__top text-center">
+						<h1>Βήματα παραγωγικής διαδικασίας</h1>
+						<img src="assets/img/craft-text-img-2.svg" alt="craft-text" class="craft-text-2" />
+					</div>
+					<div class="theme-tab">
+						<div class="theme-tab__nav-container overflow-auto">
+							<div class="nav nav-tabs justify-content-center mx-auto rounded-pill overflow-hidden flex-nowrap mb-2" id="craft-tab" role="tablist">
+								<button class="nav-link fw-bold rounded-0 active" id="craft-step12-tab" data-bs-toggle="tab" data-bs-target="#craft-step12" type="button" role="tab" aria-controls="craft-step12" aria-selected="true">ΑΛΕΣΜΑ</button>
+								<button class="nav-link fw-bold rounded-0" id="craft-step22-tab" data-bs-toggle="tab" data-bs-target="#craft-step22" type="button" role="tab" aria-controls="craft-step22" aria-selected="false">ΒΡΑΣΗ</button>
+								<button class="nav-link fw-bold rounded-0" id="craft-step32-tab" data-bs-toggle="tab" data-bs-target="#craft-step32" type="button" role="tab" aria-controls="craft-step32" aria-selected="false">ΖΥΜΩΣΗ</button>
+								<button class="nav-link fw-bold rounded-0" id="craft-step42-tab" data-bs-toggle="tab" data-bs-target="#craft-step42" type="button" role="tab" aria-controls="craft-step42" aria-selected="false">ΕΜΦΙΑΛΩΣΗ</button>
+							</div>
+						</div>
+						<div class="tab-content mx-auto" id="craft-tabContent">
+							<div class="tab-pane fade show active" id="craft-step12" role="tabpanel" aria-labelledby="craft-step12-tab" tabindex="0">
+								<div class="row">
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-5.jpg" alt="" /></picture>
+											<p>Οι εκλεκτές βύνες κριθαριού αλέθονται με προσοχή, απελευθερώνοντας την πολύτιμη καρδιά των σπόρων που θα δώσει σώμα και ισορροπία στη Χόππυ Λάγκερ μας.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-6.jpg" alt="" /></picture>
+											<p>Νερό και βύνες συναντιούνται σε ιδανική θερμοκρασία, ξεδιπλώνοντας αρώματα και δημιουργώντας τη βάση για την καθαρή, δροσιστική γεύση.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-7.jpg" alt="" /></picture>
+											<p>Στις δεξαμενές ζύμωσης, και ενώ η μαγιά ξεκινά το έργο της, προστίθενται επιλεγμένοι λυκίσκοι, πλημμυρίζοντας τη Χόππυ Λάγκερ με αρώματα.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-8.jpg" alt="" /></picture>
+											<p>ΣΗ μπύρα μας, αρωματική και κρυστάλλινη, φιλτράρεται και εμφιαλώνεται, προσφέροντας μια δροσερή, ζωντανή εμπειρία γεύσης.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="tab-pane fade" id="craft-step22" role="tabpanel" aria-labelledby="craft-step22-tab" tabindex="0">
+								<div class="row">
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-5.jpg" alt="" /></picture>
+											<p>Οι εκλεκτές βύνες κριθαριού αλέθονται με προσοχή, απελευθερώνοντας την πολύτιμη καρδιά των σπόρων που θα δώσει σώμα και ισορροπία στη Χόππυ Λάγκερ μας.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-6.jpg" alt="" /></picture>
+											<p>Νερό και βύνες συναντιούνται σε ιδανική θερμοκρασία, ξεδιπλώνοντας αρώματα και δημιουργώντας τη βάση για την καθαρή, δροσιστική γεύση.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-7.jpg" alt="" /></picture>
+											<p>Στις δεξαμενές ζύμωσης, και ενώ η μαγιά ξεκινά το έργο της, προστίθενται επιλεγμένοι λυκίσκοι, πλημμυρίζοντας τη Χόππυ Λάγκερ με αρώματα.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-8.jpg" alt="" /></picture>
+											<p>ΣΗ μπύρα μας, αρωματική και κρυστάλλινη, φιλτράρεται και εμφιαλώνεται, προσφέροντας μια δροσερή, ζωντανή εμπειρία γεύσης.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="tab-pane fade" id="craft-step32" role="tabpanel" aria-labelledby="craft-step32-tab" tabindex="0">
+								<div class="row">
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-5.jpg" alt="" /></picture>
+											<p>Οι εκλεκτές βύνες κριθαριού αλέθονται με προσοχή, απελευθερώνοντας την πολύτιμη καρδιά των σπόρων που θα δώσει σώμα και ισορροπία στη Χόππυ Λάγκερ μας.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-6.jpg" alt="" /></picture>
+											<p>Νερό και βύνες συναντιούνται σε ιδανική θερμοκρασία, ξεδιπλώνοντας αρώματα και δημιουργώντας τη βάση για την καθαρή, δροσιστική γεύση.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-7.jpg" alt="" /></picture>
+											<p>Στις δεξαμενές ζύμωσης, και ενώ η μαγιά ξεκινά το έργο της, προστίθενται επιλεγμένοι λυκίσκοι, πλημμυρίζοντας τη Χόππυ Λάγκερ με αρώματα.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-8.jpg" alt="" /></picture>
+											<p>ΣΗ μπύρα μας, αρωματική και κρυστάλλινη, φιλτράρεται και εμφιαλώνεται, προσφέροντας μια δροσερή, ζωντανή εμπειρία γεύσης.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="tab-pane fade" id="craft-step42" role="tabpanel" aria-labelledby="craft-step42-tab" tabindex="0">
+								<div class="row">
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-5.jpg" alt="" /></picture>
+											<p>Οι εκλεκτές βύνες κριθαριού αλέθονται με προσοχή, απελευθερώνοντας την πολύτιμη καρδιά των σπόρων που θα δώσει σώμα και ισορροπία στη Χόππυ Λάγκερ μας.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-6.jpg" alt="" /></picture>
+											<p>Νερό και βύνες συναντιούνται σε ιδανική θερμοκρασία, ξεδιπλώνοντας αρώματα και δημιουργώντας τη βάση για την καθαρή, δροσιστική γεύση.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-7.jpg" alt="" /></picture>
+											<p>Στις δεξαμενές ζύμωσης, και ενώ η μαγιά ξεκινά το έργο της, προστίθενται επιλεγμένοι λυκίσκοι, πλημμυρίζοντας τη Χόππυ Λάγκερ με αρώματα.</p>
+										</div>
+									</div>
+									<div class="col-xl-3 col-lg-4 col-md-6">
+										<div class="craft__item">
+											<picture><img src="assets/img/craft-item-8.jpg" alt="" /></picture>
+											<p>ΣΗ μπύρα μας, αρωματική και κρυστάλλινη, φιλτράρεται και εμφιαλώνεται, προσφέροντας μια δροσερή, ζωντανή εμπειρία γεύσης.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- craft section end -->
+
+			<!--  section start -->
+			<section class="product-detalis position-relative z-1">
+				<div class="container">
+					<div class="row">
+						<div class="col-lg-4 text-center text-lg-end">
+							<div class="product-detalis-content left">
+								<picture><img src="assets/img/product-detalis-logo-1.svg" alt="" /></picture>
+								<p>Για τις στιγμές ξεγνοιασιάς φτιάξαμε μία Βάις με εκχύλισμα Κυπριακής μαντόρας και φλούδα πορτοκαλιού. Η δική μας crafted μπύρα που "ξεχειλίζει" με με αρώματα και γεύσεις του τόπου μας.</p>
+								<h3>Κυπριακή Μαντόρα!</h3>
+								<p>Ήξερες ότι η μαντόρα είναι ένα φρούτο που συνδυάζει το πορτοκάλι με το μανταρίνι τόσο στη γεύση όσο και στο μέγεθος; Η μαντόρα καλλιεργείται αποκλειστικά στην Κύπρο!</p>
+							</div>
+						</div>
+						<div class="col-lg-4 order-last order-lg-0">
+							<div class="product-detalis-img">
+								<img src="assets/img/product-detalis.png" alt="" />
+							</div>
+						</div>
+						<div class="col-lg-4">
+							<div class="product-detalis-content right">
+								<picture><img src="assets/img/product-detalis-logo-2.svg" alt="" /></picture>
+								<p>Για τους λάτρεις της, τη φτιάξαμε με αρώματα εσπεριδοειδών και γενναίες δόσεις αρωματικού λυκίσκου ανώτερης ποιότητας. Η μέθοδος dry hopping με το ζεστό κλίμα μας, χαρίζουν μία ξεδιψαστική δροσιά!</p>
+								<h3>Craft μέθοδος Dry Hopping;</h3>
+								<p>Είναι η μέθοδος όπου ο επιλεγμένος λυκίσκος προστίθεται στις δεξαμενές ζύμωσης, αποκαλύπτοντας πλούσια αρώματα και βάθος γεύσης, μαζί με την ευχάριστη αψάδα που κάνει κάθε γουλιά μοναδική.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				<img src="assets/img/beer-shape.png" alt="shape" class="cta__shape w-100 position-absolute start-0 bottom-0 z-n1" />
+			</section>
+			<!--  section end -->
+		</main>
+
+		<footer class="footer text-white py-5">
+			<div class="container">
+				<div class="row align-items-center text-center text-lg-start">
+					<!-- Social icons -->
+					<div class="col-12 col-lg-4 mb-3 mb-lg-0 d-flex justify-content-center justify-content-lg-start gap-3">
+						<a href="https://www.facebook.com/sandybeercyprus/" target="_blank" rel="noopener" class="social-icon">
+							<img src="assets/img/icon/facebook-app-symbol.png" alt="Facebook" />
+						</a>
+						<a href="https://www.instagram.com/sandybeercyprus/" target="_blank" rel="noopener" class="social-icon">
+							<img src="assets/img/icon/instagram.png" alt="Instagram" />
+						</a>
+						<a href="#" class="social-icon">
+							<img src="assets/img/icon/linkedin.png" alt="LinkedIn" />
+						</a>
+					</div>
+
+					<!-- Logo -->
+					<div class="col-12 col-lg-4 mb-3 mb-lg-0 text-center">
+						<img src="assets/img/santy-logo-white.png" alt=" Logo" class="footer-logo img-fluid" />
+					</div>
+
+					<!-- Footer text -->
+					<div class="col-12 col-lg-4 text-center text-lg-end small">
+						<p class="mb-1">
+							<a href="privacy-policy" class="text-white fw-bold text-decoration-underline">Privacy Policy</a><br />
+							<a href="nutrients" class="text-white fw-bold text-decoration-underline">Nutrients</a>
+						</p>
+						<p class="mb-1">
+							<strong>Επικοινωνία:</strong><br />
+							Photos Photiades Breweries Ltd,<br />
+							1 Lemesos Avenue, 2540 Dali, Nicosia, Cyprus
+						</p>
+						<p class="mb-1">
+							ΣΑΝΤΥ ©
+							<script>
+								document.write(new Date().getFullYear());
+							</script>
+							2025 All rights reserved.
+						</p>
+						<p class="mb-1">Created by Innovation Leo Burnett.</p>
+						<p class="mb-0">Crafted with passion by Photos Photiades Breweries Ltd.</p>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<!-- vendor js -->
+		<script src="assets/js/popper.min.js"></script>
+		<script src="assets/js/bootstrap.bundle.min.js"></script>
+		<script src="assets/js/swiper-bundle.min.js"></script>
+
+		<!-- main js -->
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>

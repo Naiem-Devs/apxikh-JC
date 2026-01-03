@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<!-- Title -->
+		<title>Apxikh</title>
+
+		<!-- favicon -->
+		<link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png" />
+		<link rel="icon" type="image/png" sizes="512x512" href="assets/img/favicon/android-chrome-512x512.png" />
+		<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon/android-chrome-192x192.png" />
+		<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png" />
+		<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png" />
+		<link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon/favicon.ico" />
+		<link rel="manifest" href="assets/img/favicon/site.webmanifest" />
+
+		<!-- vendor css -->
+		<link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="assets/fonts/fonts.css" />
+		<link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
+
+		<!-- main css -->
+		<link rel="stylesheet" href="assets/css/style.css" />
+		<link rel="stylesheet" href="assets/css/responsive.css" />
+	</head>
+
+	<body>
+		<!-- header section start -->
+		<header class="header fixed-top">
+			<div class="container-lg">
+				<div class="header__wrapper d-flex align-items-center">
+					<button title="offcanvas toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu" class="header__menubar border-0 d-lg-none d-flex align-items-center justify-content-center rounded flex-shrink-0 fs-5">
+						<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+							<path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+						</svg>
+					</button>
+					<ul class="header__menu flex-grow-1 d-none d-lg-flex align-items-center justify-content-between">
+						<li><a href="#" class="header__menu-link d-inline-block fw-bold">ΑΡΧΙΚΉ</a></li>
+						<li><a href="#" class="header__menu-link d-inline-block fw-bold">ΓΙΑ ΔΕΣΙΜΟ</a></li>
+						<li><a href="#" class="header__menu-link d-inline-block fw-bold">ΖΥΘΟΤΕΧΝΊΑ</a></li>
+						<li><a href="#" class="header__menu-link d-inline-block fw-bold">ΕΜΠΕΙΡΙΕΣ ΣΤΟ ΧΑΡΤΙ</a></li>
+					</ul>
+					<div class="header__search position-relative">
+						<input title="search" type="search" class="header__search-input w-100 rounded-pill bg-white border-0" />
+						<img src="assets/img/icon/search.svg" alt="search" class="header__search-icon position-absolute top-50 translate-middle-y start-0 ms-3" />
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<!-- offcanvas menu start -->
+
+		<div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel" role="dialog">
+			<div class="offcanvas-header">
+				<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+			</div>
+			<div class="offcanvas-body">
+				<ul class="offcanvas__menu d-flex flex-column gap-4 align-items-center justify-content-center">
+					<li><a href="#" class="offcanvas__menu-link d-inline-block fw-bold fs-5">ΑΡΧΙΚΉ</a></li>
+					<li><a href="#" class="offcanvas__menu-link d-inline-block fw-bold fs-5">ΓΙΑ ΔΕΣΙΜΟ</a></li>
+					<li><a href="#" class="offcanvas__menu-link d-inline-block fw-bold fs-5">ΖΥΘΟΤΕΧΝΊΑ</a></li>
+					<li><a href="#" class="offcanvas__menu-link d-inline-block fw-bold fs-5">ΕΜΠΕΙΡΙΕΣ ΣΤΟ ΧΑΡΤΙ</a></li>
+				</ul>
+			</div>
+		</div>
+		<!-- offcanvas menu end -->
+
+		<!-- header section end -->
+
+		<main>
+			<!-- cta section start -->
+			<section class="cta position-relative z-1">
+				<img src="assets/img/tree-left.png" alt="tree-left" class="tree-left" />
+				<div class="container text-center">
+					<div class="beer-content">
+						<img src="assets/img/beer-left.png" alt="beer-left" class="beer-left" />
+						<img src="assets/img/eanty-logo.png" alt="eanty-logo" class="eanty-logo-beer" />
+						<h3>Η δική μας crafted μπύρα</h3>
+						<p>ΑΠΟΛΑΥΣΕ ΤΗΝ ΚΑΙ ΖΗΣΕ ΤΗΝ ΑΥΘΕΝΤΙΚΗ ΚΥΠΡΙΑΚΗ ΕΜΠΕΙΡΙΑ, ΠΟΥ ΣΥΝΔΥΑΖΕΙ ΤΗΝ ΠΑΡΑΔΟΣΗ ΤΗΣ ΖΥΘΟΠΟΙΙΑΣ ΚΑΙ ΤΟΝ ΣΥΓΧΡΟΝΟ ΧΑΡΑΚΤΗΡΑ ΤΗΣ ΝΕΑΣ ΓΕΝΙΑΣ.</p>
+						<img src="assets/img/beer-right.png" alt="beer-right" class="beer-right" />
+					</div>
+				</div>
+				<img src="assets/img/sun-right.png" alt="sun-right" class="sun-right" />
+				<img src="assets/img/beer-shape.png" alt="shape" class="cta__shape w-100 position-absolute start-0 bottom-0 z-n1" />
+			</section>
+			<!-- cta section end -->
+
+			<!-- service section start -->
+			<section class="service service--v2 position-relative overflow-hidden z-1">
+				<div class="container">
+					<div class="service__wrapper">
+						<div class="row g-5">
+							<div class="col-md-12">
+								<div class="service__card mx-auto text-center d-flex flex-column align-items-center justify-content-center">
+									<div class="service__icon">
+										<img src="assets/img/service-logo-1.png" alt="service logo" class="w-100" />
+									</div>
+									<h1>Γεύση από Κύπρο</h1>
+									<p class="service__desc fw-bold ">Δύο μοναδικά είδη crafty μπύρας, δημιουργημένα με έναν έντεχνο τρόπο ζυθοποίησης, αξιοποιώντας την τεχνογνωσία της Photos Photiades Breweries, ενός ζυθοποιείου με βαθιά παράδοση που τιμά τις μικρές, αυθεντικές crafty μεθόδους. Οι crafty μπύρες μας παράγονται σε μικρές παρτίδες, αποπνέοντας τον αυθεντικό κυπριακό χαρακτήρα και την τεχνική των craft μπυρών.</p>
+									<p class="service__desc fw-bold">Η Σάντυ είναι έμπνευση των καρπών της εύφορης γης που πατάμε, η Κύπρος μας. Δύο διαφορετικά είδη μπύρας, μία Χόππυ Λάγκερ και μία Βάις, φτιαγμένες μ' έναν έντεχνο τρόπο ζυθοποίησης που φέρουν έναν περήφανα Κυπριακό χαρακτήρα.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<img src="assets/img/section-shape-1.png" alt="shape" class="service__shape w-100 white-shape position-absolute start-0 bottom-0 z-n1" />
+			</section>
+			<!-- service section end -->
+
+			<!-- product section start -->
+			<section class="product overflow-hidden">
+				<div class="container">
+					<h2 class="product__title mx-auto text-center">Όλοι εμείς, με μεράκι και αγάπη για την μπύρα και τον τόπο φέραμε τη Σάντυ Κύπρου Ζύθος"στο τραπέζι σας.</h2>
+					<div class="product__slider swiper overflow-visible">
+						<div class="product__slider-wrapper swiper-wrapper">
+							<div class="product__item swiper-slide">
+								<a href="#" class="product__thumb d-block w-100 h-100 overflow-hidden"><img src="assets/img/product-thumb-1.jpg" alt="product thumb" class="w-100 h-100 object-fit-cover" /></a>
+							</div>
+							<div class="product__item swiper-slide">
+								<a href="#" class="product__thumb d-block w-100 h-100 overflow-hidden"><img src="assets/img/product-thumb-2.jpg" alt="product thumb" class="w-100 h-100 object-fit-cover" /></a>
+							</div>
+							<div class="product__item swiper-slide">
+								<a href="#" class="product__thumb d-block w-100 h-100 overflow-hidden"><img src="assets/img/product-thumb-3.jpg" alt="product thumb" class="w-100 h-100 object-fit-cover" /></a>
+							</div>
+							<div class="product__item swiper-slide">
+								<a href="#" class="product__thumb d-block w-100 h-100 overflow-hidden"><img src="assets/img/product-thumb-4.jpg" alt="product thumb" class="w-100 h-100 object-fit-cover" /></a>
+							</div>
+							<div class="product__item swiper-slide">
+								<a href="#" class="product__thumb d-block w-100 h-100 overflow-hidden"><img src="assets/img/product-thumb-5.jpg" alt="product thumb" class="w-100 h-100 object-fit-cover" /></a>
+							</div>
+							<div class="product__item swiper-slide">
+								<a href="#" class="product__thumb d-block w-100 h-100 overflow-hidden"><img src="assets/img/product-thumb-1.jpg" alt="product thumb" class="w-100 h-100 object-fit-cover" /></a>
+							</div>
+							<div class="product__item swiper-slide">
+								<a href="#" class="product__thumb d-block w-100 h-100 overflow-hidden"><img src="assets/img/product-thumb-2.jpg" alt="product thumb" class="w-100 h-100 object-fit-cover" /></a>
+							</div>
+							<div class="product__item swiper-slide">
+								<a href="#" class="product__thumb d-block w-100 h-100 overflow-hidden"><img src="assets/img/product-thumb-3.jpg" alt="product thumb" class="w-100 h-100 object-fit-cover" /></a>
+							</div>
+							<div class="product__item swiper-slide">
+								<a href="#" class="product__thumb d-block w-100 h-100 overflow-hidden"><img src="assets/img/product-thumb-4.jpg" alt="product thumb" class="w-100 h-100 object-fit-cover" /></a>
+							</div>
+							<div class="product__item swiper-slide">
+								<a href="#" class="product__thumb d-block w-100 h-100 overflow-hidden"><img src="assets/img/product-thumb-5.jpg" alt="product thumb" class="w-100 h-100 object-fit-cover" /></a>
+							</div>
+						</div>
+						<div class="swiper-scrollbar position-static mx-auto"></div>
+					</div>
+				</div>
+			</section>
+			<!-- product section end -->
+		</main>
+
+		<footer class="footer text-white py-5">
+			<div class="container">
+				<div class="row align-items-center text-center text-lg-start">
+					<!-- Social icons -->
+					<div class="col-12 col-lg-4 mb-3 mb-lg-0 d-flex justify-content-center justify-content-lg-start gap-3">
+						<a href="https://www.facebook.com/sandybeercyprus/" target="_blank" rel="noopener" class="social-icon">
+							<img src="assets/img/icon/facebook-app-symbol.png" alt="Facebook" />
+						</a>
+						<a href="https://www.instagram.com/sandybeercyprus/" target="_blank" rel="noopener" class="social-icon">
+							<img src="assets/img/icon/instagram.png" alt="Instagram" />
+						</a>
+						<a href="#" class="social-icon">
+							<img src="assets/img/icon/linkedin.png" alt="LinkedIn" />
+						</a>
+					</div>
+
+					<!-- Logo -->
+					<div class="col-12 col-lg-4 mb-3 mb-lg-0 text-center">
+						<img src="assets/img/santy-logo-white.png" alt=" Logo" class="footer-logo img-fluid" />
+					</div>
+
+					<!-- Footer text -->
+					<div class="col-12 col-lg-4 text-center text-lg-end small">
+						<p class="mb-1">
+							<a href="privacy-policy" class="text-white fw-bold text-decoration-underline">Privacy Policy</a><br />
+							<a href="nutrients" class="text-white fw-bold text-decoration-underline">Nutrients</a>
+						</p>
+						<p class="mb-1">
+							<strong>Επικοινωνία:</strong><br />
+							Photos Photiades Breweries Ltd,<br />
+							1 Lemesos Avenue, 2540 Dali, Nicosia, Cyprus
+						</p>
+						<p class="mb-1">
+							ΣΑΝΤΥ ©
+							<script>
+								document.write(new Date().getFullYear());
+							</script>
+							2025 All rights reserved.
+						</p>
+						<p class="mb-1">Created by Innovation Leo Burnett.</p>
+						<p class="mb-0">Crafted with passion by Photos Photiades Breweries Ltd.</p>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<!-- vendor js -->
+		<script src="assets/js/popper.min.js"></script>
+		<script src="assets/js/bootstrap.bundle.min.js"></script>
+		<script src="assets/js/swiper-bundle.min.js"></script>
+
+		<!-- main js -->
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>

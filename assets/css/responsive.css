@@ -1,0 +1,1252 @@
+@media (min-width: 1400px) {
+	.testimonial .container {
+		max-width: 1440px;
+	}
+}
+
+@media (max-width: 1679px) {
+	.product__card-thumb {
+		max-width: 900px;
+		position: absolute;
+		left: -40px;
+		top: 50%;
+		transform: translateY(-50%);
+	}
+
+	.tree-left {
+		max-width: 400px;
+	}
+
+	.sun-right {
+		max-width: 302px;
+	}
+
+	.beer-left {
+		max-width: 400px;
+		left: 202px;
+	}
+
+	.beer-right {
+		max-width: 310px;
+		right: 240px;
+	}
+
+	.beer-content {
+		height: 972px;
+	}
+}
+
+/* 
+  Extra large devices (less than 1400px)
+*/
+@media (max-width: 1399px) {
+	.hero__shape {
+		width: 850px;
+	}
+	.service {
+		padding: 200px 0 180px;
+	}
+	.cta__thumb {
+		max-width: 880px;
+	}
+	.cta__wrapper {
+		padding-block: 180px 80px;
+	}
+	.cta__shape {
+		height: 200px;
+	}
+	.product {
+		padding-block: 220px 136px;
+	}
+
+	.crafted {
+		padding-block: 130px 390px;
+	}
+
+	.crafted-img-1 {
+		max-width: 450px;
+		left: 5%;
+	}
+
+	.crafted-img-2 {
+		max-width: 90px;
+	}
+
+	.crafted-img-3 {
+		max-width: 250px;
+	}
+	.product__slider-wrapper {
+		padding-block: 90px;
+	}
+	.product__item {
+		width: 420px;
+		height: 280px;
+	}
+	.product__thumb {
+		border-radius: 60px;
+	}
+	.craft {
+		padding-top: 180px;
+	}
+	.craft__title h2 {
+		font-size: 56px;
+	}
+	.product__card-thumb {
+		max-width: 700px;
+		left: -24px;
+	}
+	.product__card-content {
+		max-width: 420px;
+	}
+	.product__shape {
+		height: 480px;
+	}
+	.contact__wrapper {
+		max-width: 750px;
+	}
+	.contact__beer-bottle {
+		width: 250px;
+		bottom: -90px;
+		right: 30px;
+	}
+	.contact__jug-shape {
+		width: 400px;
+	}
+	.form__input-list {
+		gap: 48px;
+	}
+	.contact {
+		min-height: 100vh;
+	}
+	.contact__bg-shape {
+		height: 260px;
+	}
+	.enjoy {
+		padding-block: 180px 154px;
+	}
+	.enjoy__title {
+		font-size: 55px;
+	}
+
+	.tree-left {
+		max-width: 342px;
+		bottom: -34px;
+	}
+
+	.sun-right {
+		max-width: 302px;
+	}
+
+	.beer-left {
+		max-width: 315px;
+		left: 202px;
+		bottom: 0;
+	}
+
+	.beer-right {
+		max-width: 255px;
+		right: 224px;
+		bottom: 16px;
+	}
+
+	.beer-content {
+		height: 894px;
+		padding-bottom: 69px;
+	}
+	.crafted__img img {
+		max-width: 100%;
+	}
+
+	.crafted__content p {
+		font-size: 22px;
+	}
+
+	img.crafted-img-4 {
+		left: 3%;
+		max-width: 240px;
+		bottom: 50px;
+	}
+
+	img.crafted-img-5 {
+		max-width: 315px;
+		bottom: 25px;
+	}
+
+	img.crafted-img-6 {
+		max-width: 285px;
+	}
+	.craft__top h1 {
+		font-size: 50px;
+	}
+
+	.craft__item picture {
+		height: 200px;
+		margin-bottom: 40px;
+	}
+
+	.product-detalis-img img {
+		max-width: 668px;
+		top: 40px;
+	}
+}
+
+/* 
+  Large devices (less than 1200px)
+*/
+@media (max-width: 1199px) {
+	.header__wrapper {
+		gap: 70px;
+	}
+	.header__search {
+		width: 280px;
+	}
+	.hero__logo {
+		max-width: 400px;
+		top: 230px;
+	}
+	.hero__shape {
+		width: 740px;
+	}
+	.service {
+		padding: 180px 0 130px;
+	}
+	.cta__thumb {
+		max-width: 770px;
+		margin-right: 0;
+	}
+	.cta__shape {
+		height: 150px;
+	}
+	.cta__wrapper {
+		padding-block: 180px 50px;
+	}
+	.product {
+		padding-block: 180px 100px;
+	}
+	.product__slider-wrapper {
+		padding-block: 60px 80px;
+	}
+	.product__item {
+		width: 360px;
+		height: 250px;
+	}
+	.product__thumb {
+		border-radius: 48px;
+	}
+	.swiper-scrollbar {
+		width: 600px !important;
+	}
+	.service__title {
+		font-size: 26px;
+	}
+	.craft__title h2 {
+		font-size: 48px;
+	}
+	.craft__title {
+		margin-bottom: 48px;
+	}
+	.theme-tab .nav-link {
+		font-size: 24px;
+		line-height: 30px;
+		min-width: 160px;
+		padding: 12px;
+	}
+	.craft__step {
+		gap: 40px;
+		padding: 40px 50px;
+	}
+	.craft__step-thumb {
+		width: 400px;
+		height: 290px;
+	}
+	.craft__step-title {
+		font-size: 40px;
+		margin-bottom: 40px;
+	}
+	.craft__step-desc {
+		font-size: 20px;
+		margin-bottom: 40px;
+	}
+	.product__card-thumb {
+		max-width: 560px;
+		left: -24px;
+	}
+	.product__card-content {
+		max-width: 390px;
+	}
+	.product__card-desc {
+		font-size: 20px;
+	}
+
+	.product__card--one .product__card-logo {
+		width: 300px;
+	}
+	.product__card--two .product__card-logo {
+		width: 180px;
+	}
+	.product__card-list {
+		gap: 120px;
+	}
+	.product__shape {
+		height: 420px;
+	}
+	.contact__wrapper {
+		max-width: 600px;
+	}
+	.contact__title {
+		margin: 0 0 40px 30px;
+	}
+	.form__input-list {
+		gap: 40px;
+	}
+	.contact__beer-bottle {
+		width: 200px;
+		bottom: -70px;
+	}
+	.contact__jug-shape {
+		width: 330px;
+		bottom: -9px;
+	}
+	.contact__bg-shape {
+		height: 220px;
+	}
+	.testimonial__item-title {
+		font-size: 70px;
+	}
+	.experience {
+		padding-top: 160px;
+	}
+	.experience__card {
+		height: 450px;
+	}
+	.experience__card-content {
+		top: 30px;
+		right: 70px;
+		width: 260px;
+	}
+	.experience__card-title {
+		font-size: 35px;
+	}
+	.experience__right {
+		padding-left: 20px;
+		gap: 20px;
+	}
+	.experience__card--sm .experience__card-title {
+		font-size: 30px;
+		max-width: 156px;
+	}
+	.experience__card--sm {
+		height: 220px;
+	}
+	.experience__card--sm {
+		height: 282px;
+	}
+	.experience__shape {
+		height: 250px;
+	}
+	.enjoy {
+		padding-block: 140px 100px;
+	}
+	.enjoy__thumb {
+		height: 450px;
+	}
+	.enjoy__content {
+		padding-left: 20px;
+	}
+	.enjoy__title {
+		font-size: 48px;
+		margin-bottom: 40px;
+	}
+	.enjoy__desc {
+		font-size: 18px;
+		line-height: 26px;
+	}
+
+	.crafted {
+		padding-block: 110px 275px;
+	}
+
+	.crafted-img-1 {
+		max-width: 350px;
+		left: 5%;
+		bottom: 30px;
+	}
+
+	.crafted-img-2 {
+		max-width: 55px;
+		bottom: 103px;
+	}
+
+	.crafted-img-3 {
+		max-width: 180px;
+		bottom: 40px;
+	}
+	.crafted-top img {
+		max-width: 100px;
+	}
+
+	.crafted-top h1 {
+		font-size: 44px;
+	}
+
+	.crafted-top h1 span {
+		font-size: 50px;
+	}
+	.tiBlog__item picture {
+		height: 320px;
+	}
+
+	.tiBlog__item {
+		margin-bottom: 100px;
+	}
+
+	.tiBlog__item h1 {
+		font-size: 30px;
+	}
+	.tiBlog {
+		padding-block: 120px 100px;
+	}
+
+	.Festive-area {
+		padding: 115px 0 200px;
+	}
+
+	.Festive__content p {
+		font-size: 24px;
+	}
+
+	.tree-left {
+		max-width: 290px;
+		bottom: -43px;
+		left: 28px;
+	}
+
+	.sun-right {
+		max-width: 216px;
+	}
+
+	.beer-left {
+		max-width: 330px;
+		left: 90px;
+		bottom: 0;
+	}
+
+	.eanty-logo-beer {
+		max-width: 270px;
+	}
+
+	.beer-right {
+		max-width: 269px;
+		right: 117px;
+		bottom: 16px;
+	}
+
+	.beer-content {
+		height: 894px;
+		padding-bottom: 69px;
+	}
+	.disclaimer-content h1 {
+		font-size: 60px;
+	}
+
+	.disclaimer-btns a {
+		width: 200px;
+		font-size: 38px;
+	}
+
+	.disclaimer-btns {
+		gap: 36px;
+	}
+
+	.disclaimer {
+		min-height: 850px;
+	}
+	.crafted__img img {
+		max-width: 100%;
+	}
+
+	.crafted__content p {
+		font-size: 22px;
+	}
+
+	img.crafted-img-4 {
+		left: 3%;
+		max-width: 240px;
+		bottom: 50px;
+	}
+
+	img.crafted-img-5 {
+		max-width: 315px;
+		bottom: 25px;
+		left: 32%;
+	}
+
+	img.crafted-img-6 {
+		max-width: 285px;
+	}
+	.craft__top h1 {
+		font-size: 36px;
+	}
+
+	.craft__top {
+		gap: 50px;
+	}
+
+	.craft__top .craft-text {
+		max-width: 170px;
+	}
+
+	.craft__item picture {
+		height: 200px;
+		margin-bottom: 40px;
+	}
+
+	.product-detalis-img img {
+		max-width: 568px;
+		top: 202px;
+	}
+
+	.product-detalis {
+		padding: 150px 0 240px;
+	}
+	.craft--v2 .tab-content .row {
+		gap: 50px 0px;
+	}
+}
+
+/* 
+  Medium devices (less than 992px)
+*/
+@media (max-width: 991px) {
+	.header {
+		padding-block: 24px;
+	}
+	.header__wrapper {
+		gap: 20px;
+		justify-content: space-between;
+	}
+	.header__search {
+		width: 100%;
+	}
+	.header__menubar {
+		width: 36px;
+		height: 36px;
+		background-color: var(--white);
+	}
+	.header__menubar svg {
+		width: 24px;
+	}
+	.hero__logo {
+		max-width: 350px;
+	}
+	.hero__shape {
+		width: 600px;
+		left: -80px;
+	}
+	.service {
+		padding: 140px 0 110px;
+	}
+	.service__icon {
+		width: 170px;
+	}
+
+	.service__card--one .service__logo img {
+		width: 220px;
+	}
+	.service__card--two .service__logo img {
+		width: 150px;
+	}
+	.service__logo {
+		min-height: 130px;
+	}
+	.cta__wrapper {
+		padding-block: 140px 50px;
+	}
+	.cta__thumb {
+		max-width: 600px;
+	}
+	.cta__shape {
+		height: 130px;
+	}
+	.product {
+		padding-block: 140px 80px;
+	}
+	.testimonial {
+		padding-block: 140px 100px;
+	}
+	.craft {
+		padding-top: 120px;
+	}
+	.craft__title h2 {
+		font-size: 40px;
+		letter-spacing: 4px;
+	}
+	.theme-tab .nav-link {
+		font-size: 20px;
+		line-height: 26px;
+		min-width: 140px;
+	}
+
+	.craft__step {
+		flex-direction: column;
+		padding: 40px 32px;
+		border-radius: 32px;
+	}
+	.craft__step-thumb {
+		width: 100%;
+		height: 320px;
+	}
+	.product__card-thumb {
+		position: static;
+		transform: unset;
+		max-width: 440px;
+		margin: 0 auto 40px;
+	}
+	.product__card-content {
+		max-width: 100%;
+		text-align: center;
+	}
+	.product__card-list {
+		gap: 80px;
+	}
+	.product__shape {
+		height: 380px;
+	}
+	.contact__bg-shape {
+		height: 200px;
+	}
+	.experience__right {
+		padding-left: 0;
+		padding-top: 20px;
+	}
+	.experience__title {
+		margin-bottom: 40px;
+		margin-left: 0;
+	}
+	.experience__card--sm {
+		height: 300px;
+	}
+	.experience {
+		padding-top: 140px;
+	}
+	.experience__shape {
+		height: 200px;
+	}
+	.enjoy {
+		padding-block: 120px 80px;
+	}
+	.enjoy__title {
+		margin-left: 0;
+	}
+	.enjoy__content {
+		padding-left: 0;
+		padding-top: 24px;
+	}
+
+	.crafted {
+		padding-block: 110px 275px;
+	}
+
+	.crafted-img-1 {
+		max-width: 310px;
+		left: 5%;
+		bottom: 30px;
+	}
+
+	.crafted-img-2 {
+		max-width: 55px;
+		bottom: 103px;
+	}
+
+	.crafted-img-3 {
+		max-width: 180px;
+		bottom: 40px;
+	}
+	.crafted-top img {
+		max-width: 100px;
+	}
+
+	.crafted-top h1 {
+		font-size: 44px;
+	}
+
+	.crafted-top h1 span {
+		font-size: 50px;
+	}
+	.tiBlog__item picture {
+		height: 230px;
+		border-radius: 24px;
+		margin-bottom: 20px;
+	}
+
+	.tiBlog__item {
+		margin-bottom: 70px;
+	}
+
+	.tiBlog__item h1 {
+		font-size: 22px;
+		margin-bottom: 20px;
+	}
+	.tiBlog {
+		padding-block: 120px 100px;
+	}
+
+	.tiBlog__title h1 {
+		font-size: 50px;
+	}
+
+	.tiBlog__title p {
+		font-size: 18px;
+	}
+
+	.Festive-area {
+		padding: 90px 0 100px;
+	}
+
+	.Festive__content p {
+		font-size: 20px;
+	}
+	.tiBlog__item a {
+		font-size: 20px;
+	}
+
+	.tiBlog:before {
+		height: 740px;
+	}
+
+	.tiBlog-btm-shape {
+		bottom: 740px;
+	}
+	.tree-left {
+		max-width: 290px;
+		bottom: -43px;
+		left: 28px;
+		display: none;
+	}
+
+	.sun-right {
+		max-width: 216px;
+		display: none;
+	}
+
+	.eanty-logo-beer {
+		max-width: 240px;
+	}
+	.beer-left {
+		max-width: 304px;
+		left: -44px;
+		bottom: 0;
+	}
+	.beer-right {
+		max-width: 245px;
+		right: -32px;
+		bottom: 16px;
+	}
+
+	.beer-content {
+		height: 640px;
+		padding-bottom: 0;
+	}
+	.service--v2 .service__card h1 {
+		font-size: 88px;
+	}
+	.disclaimer-content h1 {
+		font-size: 52px;
+		margin-bottom: 26px;
+	}
+
+	.disclaimer-btns a {
+		width: 185px;
+		font-size: 30px;
+		height: 70px;
+	}
+
+	.disclaimer-btns {
+		gap: 36px;
+	}
+
+	.disclaimer {
+		min-height: 740px;
+	}
+	.crafted__img img {
+		max-width: 100%;
+	}
+
+	.crafted__content p {
+		font-size: 18px;
+		padding: 0;
+	}
+
+	img.crafted-img-4 {
+		left: 3%;
+		max-width: 160px;
+		bottom: 50px;
+	}
+
+	img.crafted-img-5 {
+		max-width: 240px;
+		bottom: 25px;
+	}
+
+	img.crafted-img-6 {
+		max-width: 230px;
+	}
+	.craft__top h1 {
+		font-size: 36px;
+	}
+
+	.craft__top {
+		gap: 50px;
+	}
+
+	.craft--v3 .craft__top {
+		margin-bottom: 50px;
+	}
+
+	.craft__top .craft-text {
+		max-width: 170px;
+	}
+
+	.craft__item picture {
+		height: 200px;
+		margin-bottom: 40px;
+	}
+
+	.product-detalis-img img {
+		max-width: 400px;
+		top: 0;
+		position: relative;
+		transform: unset;
+		margin: auto;
+		left: 0;
+		margin-bottom: -116px;
+	}
+
+	.product-detalis {
+		padding: 150px 0 140px;
+	}
+	.craft--v2 .tab-content .row {
+		gap: 50px 0px;
+	}
+	.craft--v3 img.craft-text-2 {
+		max-width: 150px;
+	}
+	.product-detalis-content.left picture {
+		margin: auto;
+		margin-bottom: 30px;
+	}
+
+	.product-detalis-content.right picture {
+		margin-inline: auto;
+	}
+
+	.product-detalis-content.right {
+		padding: 0;
+		text-align: center;
+		margin-top: 50px;
+	}
+	.product-detalis-img {
+		text-align: center;
+	}
+}
+
+/* 
+  Small devices (less than 768px)
+*/
+@media (max-width: 767px) {
+	.hero__shape {
+		width: 400px;
+		left: -60px;
+	}
+	.hero__logo {
+		max-width: 250px;
+		top: 200px;
+	}
+	.service {
+		padding: 100px 0 80px;
+	}
+	.service__desc {
+		font-size: 18px;
+		line-height: 22px;
+	}
+	.cta__wrapper {
+		padding-block: 100px 30px;
+	}
+	.cta__shape {
+		height: 80px;
+	}
+	.product {
+		padding-block: 100px 80px;
+	}
+	.product__title {
+		font-size: 26px;
+		margin-bottom: 0;
+	}
+	.product__slider-wrapper {
+		padding-block: 50px 60px;
+	}
+	.product__item {
+		width: 300px;
+		height: 220px;
+	}
+	.product__thumb {
+		border-radius: 32px;
+	}
+	.testimonial {
+		padding-block: 100px 60px;
+	}
+	.testimonial__sun-icon {
+		width: 140px;
+	}
+	.testimonial__item-title {
+		font-size: 50px;
+	}
+	.testimonial__item-desc {
+		font-size: 20px;
+		line-height: 24px;
+	}
+	.testimonial__leaf-icon {
+		width: 140px;
+	}
+	.service--two .service__icon {
+		width: 170px;
+		height: 170px;
+	}
+	.craft {
+		padding-top: 100px;
+	}
+	.craft__title h2 {
+		font-size: 32px;
+		letter-spacing: 2px;
+	}
+	.theme-tab .nav-link {
+		font-size: 18px;
+		line-height: 24px;
+		min-width: 120px;
+		padding: 10px;
+	}
+	.craft__step {
+		padding: 24px 20px;
+		border-radius: 24px;
+	}
+	.craft__step-title {
+		font-size: 36px;
+		margin-bottom: 32px;
+	}
+	.craft__step-desc {
+		font-size: 18px;
+		margin-bottom: 30px;
+	}
+	.product__card-thumb {
+		padding-inline: 20px;
+	}
+	.product__card--one .product__card-logo {
+		width: 240px;
+	}
+	.product__card-list {
+		gap: 60px;
+	}
+	.product__card--two .product__card-logo {
+		width: 170px;
+	}
+	.product__shape {
+		height: 400px;
+	}
+	.contact__title {
+		margin: 0 0 40px;
+	}
+	.form__input-list {
+		gap: 36px;
+	}
+	.form__input-field {
+		font-size: 20px;
+	}
+	.contact__shape {
+		right: -60px;
+	}
+	.contact__jug-shape {
+		width: 240px;
+		bottom: -6px;
+	}
+	.contact__bg-shape {
+		height: 140px;
+	}
+	.experience__card-content {
+		right: auto;
+		width: 260px;
+		left: 20px;
+	}
+	.experience__card-title {
+		font-size: 30px;
+	}
+	.experience__card {
+		height: 340px;
+	}
+	.experience {
+		padding-top: 120px;
+	}
+	.enjoy {
+		padding-block: 100px 60px;
+	}
+	.enjoy__thumb {
+		height: 340px;
+	}
+	.enjoy__title {
+		font-size: 36px;
+	}
+	.binding__slide-title {
+		font-size: 60px;
+	}
+	.crafted {
+		padding-block: 110px 220px;
+	}
+
+	.crafted.v2 {
+		padding-block: 110px 160px;
+	}
+
+	.crafted-img-1 {
+		max-width: 216px;
+		left: 5%;
+		bottom: 20px;
+	}
+
+	.crafted-img-2 {
+		max-width: 36px;
+		bottom: 70px;
+	}
+
+	.crafted-img-3 {
+		max-width: 140px;
+		bottom: 18px;
+		right: 14px;
+	}
+	.crafted-top img {
+		max-width: 50px;
+	}
+
+	.crafted-top h1 {
+		font-size: 26px;
+	}
+
+	.crafted-top h1 span {
+		font-size: 30px;
+	}
+	.tiBlog__item picture {
+		height: 220px;
+		border-radius: 20px;
+		margin-bottom: 20px;
+	}
+
+	.tiBlog__item {
+		margin-bottom: 70px;
+	}
+
+	.tiBlog__item h1 {
+		font-size: 20px;
+		margin-bottom: 20px;
+	}
+	.tiBlog {
+		padding-block: 120px 19px;
+	}
+
+	.tiBlog__title h1 {
+		font-size: 42px;
+	}
+
+	.tiBlog__title p {
+		font-size: 18px;
+	}
+
+	.Festive-area {
+		padding: 75px 0 100px;
+	}
+
+	.Festive__content h1 {
+		font-size: 24px;
+		margin-bottom: 24px;
+	}
+
+	.Festive__content p {
+		font-size: 18px;
+		line-height: 1.4;
+	}
+	.tiBlog__item a {
+		font-size: 18px;
+	}
+
+	.tiBlog:before {
+		height: 75%;
+	}
+
+	.tiBlog-btm-shape {
+		bottom: 75%;
+	}
+
+	.tiBlog-btm-shape-white {
+		bottom: 0;
+	}
+	.service--v2 .service__card h1 {
+		font-size: 48px;
+	}
+	.beer-left {
+		max-width: 154px;
+		left: -44px;
+		bottom: 0;
+	}
+	.beer-right {
+		max-width: 118px;
+		right: -32px;
+		bottom: 16px;
+	}
+
+	.eanty-logo-beer {
+		max-width: 160px;
+	}
+	.disclaimer-content h1 {
+		font-size: 40px;
+		margin-bottom: 40px;
+		margin-top: 50px;
+	}
+
+	.disclaimer-btns a {
+		width: 75%;
+		font-size: 25px;
+		height: 60px;
+	}
+
+	.disclaimer-btns {
+		gap: 22px;
+		flex-direction: column;
+	}
+
+	.disclaimer {
+		min-height: 740px;
+	}
+	.crafted__img img {
+		max-width: 300px;
+		margin: auto;
+	}
+
+	.crafted__content p {
+		font-size: 18px;
+		text-align: center;
+	}
+
+	img.crafted-img-4 {
+		left: 2%;
+		max-width: 89px;
+		bottom: 16px;
+	}
+
+	img.crafted-img-5 {
+		max-width: 104px;
+		bottom: 3px;
+		left: 28%;
+	}
+
+	img.crafted-img-6 {
+		max-width: 150px;
+		bottom: 11px;
+	}
+	.crafted__img {
+		text-align: center;
+		margin-bottom: 20px;
+	}
+	.craft__top h1 {
+		font-size: 28px;
+	}
+
+section.craft--v3 {
+    padding-top: 60px;
+}
+
+	.craft__top {
+		gap: 20px;
+		flex-direction: column-reverse;
+	}
+
+	.craft--v3 .craft__top {
+		margin-bottom: 50px;
+	}
+
+	.craft__top .craft-text {
+		max-width: 130px;
+	}
+
+	.craft__item picture {
+		height: 200px;
+		margin-bottom: 20px;
+		max-width: 320px;
+	}
+
+	.product-detalis-img img {
+		max-width: 300px;
+		top: 0;
+		position: relative;
+		transform: unset;
+		margin: auto;
+		left: 0;
+		margin-bottom: -116px;
+	}
+
+	.product-detalis {
+		padding: 100px 0 140px;
+	}
+	.craft--v2 .tab-content .row {
+		gap: 30px 0px;
+	}
+
+.craft__item p {
+    font-size: 16px;
+    max-width: 350px;
+    margin: auto;
+}
+	.craft--v3 img.craft-text-2 {
+		max-width: 120px;
+	}
+	.product-detalis-content.left picture {
+		margin: auto;
+		margin-bottom: 30px;
+		max-width: 200px;
+	}
+
+	.product-detalis-content.right picture {
+		margin-inline: auto;
+		max-width: 130px;
+	}
+
+	.product-detalis-content.right {
+		padding: 0;
+		text-align: center;
+		margin-top: 50px;
+	}
+	.product-detalis-img {
+		text-align: center;
+	}
+}
+
+/* 
+  Extra small devices (less than 576px)
+*/
+@media (max-width: 575px) {
+	.contact__jug-shape {
+		width: 200px;
+	}
+	.crafted-img-1 {
+		max-width: 165px;
+		left: 5%;
+		bottom: 6px;
+	}
+
+	.crafted-img-2 {
+		max-width: 36px;
+		bottom: 45px;
+	}
+
+	.crafted-img-3 {
+		max-width: 105px;
+		bottom: 18px;
+		right: 14px;
+	}
+}
